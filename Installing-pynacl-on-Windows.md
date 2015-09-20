@@ -10,6 +10,7 @@ This is a work in progress wiki for installing pynacl library on Windows. These 
 * Make a copy and rename the following files:
   * &lt;libsodium-1.0.3-msvc&gt;/x64/Release/v110/dynamic/libsodium.dll -> sodium.dll
   * &lt;libsodium-1.0.3-msvc&gt;/x64/Release/v110/dynamic/libsodium.lib -> sodium.lib
+* Copy &lt;libsodium-1.0.3-msvc&gt;/x64/Release/v110/libsodium.dll C:\Python27\Lib\site-packages\PyNaCl-0.3.0-py2.7-amd64.egg\nacl\_lib
 * Download these two files and put them in lib sodium-msvc-1.0.3\include
   * http://msinttypes.googlecode.com/svn/trunk/inttypes.h
   * http://msinttypes.googlecode.com/svn/trunk/stdint.h
