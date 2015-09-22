@@ -21,11 +21,13 @@ This is a work in progress wiki for installing pynacl library on Windows. These 
   * cd c:\work\pynacl
   * set PATH=%PATH%;c:\python27;c:\python27\Scripts
   * set INCLUDE=c:\libsodium-1.0.3-msvc\include
-  * set LIB=c:\work\libsodium-1.0.3-msvc\x64\Release\v110\dynamic
+  * set LIB=c:\work\libsodium-1.0.3-msvc\x64\Release\v140\dynamic
   * set SODIUM_INSTALL=system
   * python setup.py install [This will probably fail]
-* Copy c:\work\libsodium-1.0.3-msvc\x64\Release\v110\libsodium.dll C:\Python27\Lib\site-packages\PyNaCl-0.3.0-py2.7-win-amd64.egg\nacl\\_lib
+* Copy c:\work\libsodium-1.0.3-msvc\x64\Release\v140\libsodium.dll C:\Python27\Lib\site-packages\PyNaCl-0.3.0-py2.7-win-amd64.egg\nacl\\_lib
 * Go back to the Command Prompt and run python setup.py install
 * Test install went properly by opening python command prompt and running the following command. It should not produce any output if install was successful.
   * import nacl.signing
 
+Options:
+* Install all Windows Updates
