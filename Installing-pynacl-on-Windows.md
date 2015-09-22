@@ -11,8 +11,8 @@ This is a work in progress wiki for installing pynacl library on Windows. These 
 * Download libsodium-msvc-1.0.3.zip ([https://download.libsodium.org/libsodium/releases/libsodium-1.0.3-msvc.zip](https://download.libsodium.org/libsodium/releases/libsodium-1.0.3-msvc.zip)
 * Extract into c:\work
 * Make a copy and rename the following files:
-  * c:\work\\<libsodium-1.0.3-msvc>/x64/Release/v110/dynamic/libsodium.dll -> sodium.dll
-  * c:\work\\<libsodium-1.0.3-msvc>/x64/Release/v110/dynamic/libsodium.lib -> sodium.lib
+  * c:\work\libsodium-1.0.3-msvc\x64\Release\v110\dynamic\libsodium.dll -> sodium.dll
+  * c:\work\libsodium-1.0.3-msvc\x64\Release\v110\dynamic\libsodium.lib -> sodium.lib
 * Download these two files and put them in lib sodium-msvc-1.0.3\include
   * http://msinttypes.googlecode.com/svn/trunk/inttypes.h
   * http://msinttypes.googlecode.com/svn/trunk/stdint.h
@@ -20,8 +20,8 @@ This is a work in progress wiki for installing pynacl library on Windows. These 
 * Open Visual C++ 2008 64-Bit Command Prompt
   * cd c:\work\pynacl
   * set PATH=%PATH%;c:\python27;c:\python27\Scripts
-  * set INCLUDE=c:\\<libsodium-1.0.3-msvc>/include
-  * set LIB=c:\work\\<libsodium-1.0.3-msvc>\x64\Release\v110\dynamic
+  * set INCLUDE=c:\libsodium-1.0.3-msvc\include
+  * set LIB=c:\work\libsodium-1.0.3-msvc\x64\Release\v110\dynamic
   * set SODIUM_INSTALL=system
   * python setup.py install [This will probably fail]
 * Copy c:\work\&lt;libsodium-1.0.3-msvc&gt;/x64/Release/v110/libsodium.dll C:\Python27\Lib\site-packages\&lt;PyNaCl-0.3.0-py2.7-win-amd64.egg&gt;\nacl\_lib
