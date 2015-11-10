@@ -15,6 +15,9 @@ sudo -H pip install -r test_requirements.txt
 - Manually upgrade the `requests` module:
 `sudo -H pip install --upgrade requests`
 
+- Build the program:
+`make`
+
 - Start the Server
 `python openbazaard.py start`
 
