@@ -1,6 +1,8 @@
 ## Installing the OpenBazaar Server on Ubuntu
 - Install all required dependencies via apt-get:
-`sudo apt-get install python-dev libffi-dev python-pylint-common python-pip`
+`sudo apt-get install python-dev libffi-dev python-pylint-common`
+- Install pip:
+`sudo easy_install pip`
 
 - Clone the Server repository:
 `git clone https://github.com/OpenBazaar/OpenBazaar-Server`
