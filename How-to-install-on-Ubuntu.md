@@ -5,15 +5,15 @@
 - Clone the Server repository:
 `git clone https://github.com/OpenBazaar/OpenBazaar-Server`
 
+- Manually upgrade the `requests` module:
+`sudo -H pip install --upgrade requests`
+
 - Install all required Python modules:
 ```
 cd OpenBazaar-Server
 sudo -H pip install -r requirements.txt
 sudo -H pip install -r test_requirements.txt
 ```
-
-- Manually upgrade the `requests` module:
-`sudo -H pip install --upgrade requests`
 
 - Build the program:
 `make`
