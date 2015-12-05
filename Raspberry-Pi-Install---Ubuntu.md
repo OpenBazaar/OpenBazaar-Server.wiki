@@ -1,31 +1,46 @@
-# Step One A - Server Setup : Raspbian Jessie
+# Step One - Setup : Ubuntu 14.04
 
-These steps will prepare your Raspberry Pi / Raspbian server for Open Bazaar.
+These steps will prepare your Raspberry Pi / Ubuntu server for Open Bazaar.
 
-## Boot the system
-Downloaded RASPBIAN JESSIE LITE : https://www.raspberrypi.org/downloads/raspbian/
+## Format an SD card with the ubuntu image
+https://wiki.ubuntu.com/ARM/RaspberryPi
 
-* Install the .img file on an SD card
-* Boot the Raspberry Pi from SD card
-* Login:
-	* user: pi
-	* pass: raspberry
-
-## Use the nifty config tool
+## Adjust the partition to fill the SD card
+( as described in https://wiki.ubuntu.com/ARM/RaspberryPi )
 ```
-sudo raspi-config
+# boot the Pi
+# login: ubuntu password: ubuntu
+sudo fdisk /dev/mmcblk0
+d [enter]
+2 [enter]
+n [enter]
+p [enter]
+2 [enter]
+[enter]
+[enter]
+w [enter]
+sudo reboot
+# system reboots
+# you log back in
+sudo resize2fs /dev/mmcblk0p2
 ```
 
-* Expand File System
-* Change User Password
-	* Change this to something only you know
-* Internationalization Options
-	* Change Keyboard Layout
-	* Generic 105-key (Intl) PC
-	* English (US) # important for users in USA
-	* continue with other default options
-* Finish
-* Reboot: Yes
+## Set a new password
+
+It is never a good idea to run a server with a default password.
+
+Run this command and follow the instructions:
+```
+passwd
+```
+
+## Prepare the server for SSH connection
+
+This will be handy for the rest of the setup.
+
+```
+sudo apt-get install -y openssh-server
+```
 
 _______________________
 
