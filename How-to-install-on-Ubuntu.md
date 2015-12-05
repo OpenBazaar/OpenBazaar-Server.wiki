@@ -10,10 +10,6 @@
 
 `git clone https://github.com/OpenBazaar/OpenBazaar-Server`
 
-- Manually upgrade the `requests` module:
-
-`sudo -H pip install --upgrade requests`
-
 - Install all required Python modules:
 ```
 cd OpenBazaar-Server
@@ -21,7 +17,7 @@ sudo -H pip install -r requirements.txt
 sudo -H pip install -r test_requirements.txt
 ```
 
-- Run checks (not really required):
+- Run checks (not required):
 `make`
 
 - Start the Server
@@ -33,6 +29,5 @@ sudo -H pip install -r test_requirements.txt
 
 >AttributeError: 'module' object has no attribute 'PROTOCOL_SSLv3'
 
-Upgrade the `requests` module (again).
-
-Please message me (@z3ntu) on WEI16416@spengergasse.at if you have more problems or edit this wiki page if anything changed.
+Upgrade the `requests` module:
+`sudo -H pip install --upgrade requests`
