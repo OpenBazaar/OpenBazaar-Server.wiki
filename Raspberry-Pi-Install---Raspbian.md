@@ -1,4 +1,4 @@
-# Step One A - Server Setup : Raspbian Jessie
+# Step One - Setup : Raspbian Jessie
 
 These steps will prepare your Raspberry Pi / Raspbian server for Open Bazaar.
 
