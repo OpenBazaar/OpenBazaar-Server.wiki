@@ -57,7 +57,7 @@ sudo pip install -r test_requirements.txt
 
 ## Run the server
 ```
-python openbazaard.py start -t -d -r 0.0.0.0
+python openbazaard.py start -t -d -a 0.0.0.0
 
 ```
 
