@@ -14,7 +14,7 @@ A good bug report must include the following four things:
 4. **Information about your environment/platform**
 
     * Include the operating system name/version
-    * Include the version of OpenBazaar you are using. You can find a commit hash in the `About OpenBazaar` tab in the menu.
+    * Include the version of OpenBazaar you are using. You can find a commit hash in the `About OpenBazaar` tab in the menu (or OpenBazaar-Server/.git/refs/heads/master if you use not a package).
     * If you are able to test multiple operating systems, do so
     * If your problem involves hardware, include information about that hardware
     * If your problem involves a server crash, provide a python backtrace from the OpenBazaar-Server console
