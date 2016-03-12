@@ -23,7 +23,7 @@ Sign up with an email account (not necessary your default email account)
 
 Download the Windows or Mac client from Private Tunnel.
 
-Get sure you change the setup of the client to use a xxxxxx 443 tcp server.
+Get sure you change the setup of the client to use a xxxxxx.privatetunnel.com 443 tcp server.
 
 Or use the universal .ovpn file for all OpenVPN clients including Linux.
 
