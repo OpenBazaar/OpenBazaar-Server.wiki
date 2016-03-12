@@ -9,7 +9,7 @@ There are a couple of good paid VPNs. https://torrentfreak.com/?s=vpn+review off
 
 But you can also use a free VPN with limited data allowance. OpenBazaar does not use much traffic.
 
-**Important:** OpenVPN based VPNs on TCP port 443 (HTTP SSL/TLS) have the highest successful penetration rate of highly restricted environments.
+**Important:** OpenVPN based VPNs on TCP port 443 (HTTP SSL/TLS) have the highest successful penetration rate in highly restricted environments.
 
 ### A working example for a public Library
 
@@ -31,18 +31,27 @@ The .ovpn file has several 'remote' entries.
 Move the line with a xxxxx 443 entry on top of this block.
 
 before:
+
 remote se-st-001.privatetunnel.com 1194 udp
+
 remote se-st-001.privatetunnel.com 1194 udp
+
 remote se-st-001.privatetunnel.com 443 tcp
+
 remote se-st-001.privatetunnel.com 1194 udp
+
 remote se-st-001.privatetunnel.com 1194 udp
 
 after:
 
 remote se-st-001.privatetunnel.com 443 tcp
+
 remote se-st-001.privatetunnel.com 1194 udp
+
 remote se-st-001.privatetunnel.com 1194 udp
+
 remote se-st-001.privatetunnel.com 1194 udp
+
 remote se-st-001.privatetunnel.com 1194 udp
 
 and save it.
