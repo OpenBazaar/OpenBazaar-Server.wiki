@@ -28,27 +28,22 @@ Get sure you change the setup of the client to use a xxxxxx 443 tcp server.
 Or use the universal .ovpn file for all clients including Linux.
 
 The .ovpn file has several 'remote' entries.
-Move the line with a xxxxx 443 entrie on top of this block.
+Move the line with a xxxxx 443 entry on top of this block.
 
 before:
-
-remote us-ca-sj-001.privatetunnel.com 1194 udp
-
-remote us-ca-sj-001.privatetunnel.com 1194 udp
-
-remote us-ca-sj-001.privatetunnel.com 443 tcp
-
-remote us-ca-sj-001.privatetunnel.com 1194 udp
+remote se-st-001.privatetunnel.com 1194 udp
+remote se-st-001.privatetunnel.com 1194 udp
+remote se-st-001.privatetunnel.com 443 tcp
+remote se-st-001.privatetunnel.com 1194 udp
+remote se-st-001.privatetunnel.com 1194 udp
 
 after:
 
-remote us-ca-sj-001.privatetunnel.com 443 tcp
-
-remote us-ca-sj-001.privatetunnel.com 1194 udp
-
-remote us-ca-sj-001.privatetunnel.com 1194 udp
-
-remote us-ca-sj-001.privatetunnel.com 1194 udp
+remote se-st-001.privatetunnel.com 443 tcp
+remote se-st-001.privatetunnel.com 1194 udp
+remote se-st-001.privatetunnel.com 1194 udp
+remote se-st-001.privatetunnel.com 1194 udp
+remote se-st-001.privatetunnel.com 1194 udp
 
 and save it.
 
