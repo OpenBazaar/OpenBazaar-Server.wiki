@@ -55,6 +55,17 @@ sudo pip install -r requirements.txt
 sudo pip install -r test_requirements.txt
 ```
 
+## Set a custom username and password
+
+Open the `ob.cfg` file in your text editor of choice (`nano` comes preinstalled on Raspbian) and set the `USERNAME` and `PASSWORD` variables to values of your choice, e.g.:
+
+```
+USERNAME=joebloggs
+PASSWORD=aVeryLong&C()mpl1cat3d5tringThatW1llBeVeryHardToGue$5
+```
+
+Remember to uncomment the lines in question (i.e. remove the leading # symbols).
+
 ## Run the server
 ```
 python openbazaard.py start -t -d -a 0.0.0.0
@@ -90,9 +101,8 @@ Earlier, you SSH'ed into the raspberry pi.  To do this you needed it's IP addres
 Now that the localhost connection has timed out.
 
 * Click the avatar at the top right of the app.
-* Click 'Admin Panel'
-* Change Server
-	* Enter in the full path for the server api, using the IP address you used earlier.  Ex: `http://192.168.1.148:18469/api/v1/`
-* Close the Admin Panel to establish connection
-
-
+* Click `Settings`
+* Click `Advanced`
+* Click the `Change` button in the Server Settings row.
+* Set the IP to match that of your Raspberry Pi, and the username and password fields to match the values you entered into your `ob.cfg` file.
+* Click `Save Changes`
