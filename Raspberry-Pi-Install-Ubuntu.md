@@ -60,7 +60,7 @@ Many of these steps will take a very long time, be patient.  It's a lot to downl
 
 ```
 sudo apt-get update
-sudo apt-get install -y git python-dev libffi-dev libssl-dev
+sudo apt-get install -y git python-dev libffi-dev libssl-dev python-setuptools
 sudo easy_install pip
 
 git clone https://github.com/OpenBazaar/OpenBazaar-Server.git
