@@ -67,12 +67,11 @@ git clone https://github.com/OpenBazaar/OpenBazaar-Server.git
 cd OpenBazaar-Server/
 
 sudo pip install -r requirements.txt
-sudo pip install -r test_requirements.txt
 ```
 
 ## Run the server
 ```
-python openbazaard.py start -t -d -r 0.0.0.0
+python openbazaard.py start -d -r 0.0.0.0
 
 ```
 
