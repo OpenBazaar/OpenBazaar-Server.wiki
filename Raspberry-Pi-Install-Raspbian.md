@@ -52,7 +52,6 @@ git clone https://github.com/OpenBazaar/OpenBazaar-Server.git
 cd OpenBazaar-Server/
 
 sudo pip install -r requirements.txt
-sudo pip install -r test_requirements.txt
 ```
 
 ## Set a custom username and password
@@ -68,7 +67,7 @@ Remember to uncomment the lines in question (i.e. remove the leading # symbols).
 
 ## Run the server
 ```
-python openbazaard.py start -t -d -a 0.0.0.0
+python openbazaard.py start -d -a 0.0.0.0
 
 ```
 
