@@ -69,6 +69,7 @@ nano ob.cfg
 ```
 
 Then uncomment and set the `USERNAME` and `PASSWORD` variables to values of your choice, like so.
+
 Before changes:
 ```
 #USERNAME = username
