@@ -60,18 +60,45 @@ Many of these steps will take a very long time, be patient.  It's a lot to downl
 
 ```
 sudo apt-get update
+sudo apt-get upgrade
 sudo apt-get install -y git python-dev libffi-dev libssl-dev python-setuptools
 sudo easy_install pip
 
 git clone https://github.com/OpenBazaar/OpenBazaar-Server.git
 cd OpenBazaar-Server/
-
+```
+Get on the latest stable release:
+```
+git checkout `git describe --tags`
+```
+Install python requirements for the server to run.
+```
 sudo pip install -r requirements.txt
+```
+
+## Set a custom username and password
+
+Open the `ob.cfg` file in your text editor of choice (`nano` comes preinstalled on Raspbian):
+```
+nano ob.cfg
+```
+
+Then uncomment and set the `USERNAME` and `PASSWORD` variables to values of your choice, like so.
+
+Before changes:
+```
+#USERNAME = username
+#PASSWORD = password
+```
+After changes:
+```
+USERNAME = joebloggs
+PASSWORD = aVeryLong&C()mpl1cat3d5tringThatW1llBeVeryHardToGue$5
 ```
 
 ## Run the server
 ```
-python openbazaard.py start -d -r 0.0.0.0
+python openbazaard.py start -d -a 0.0.0.0
 
 ```
 
@@ -79,7 +106,7 @@ python openbazaard.py start -d -r 0.0.0.0
 
 It's preferred that this is done from the client UI:
 
-Account Icon >> Admin Panel >> System >> Turn Server Off
+"Account Icon" >> Settings >> Advanced >> Shut Down the Server
 
 _______________________
 
@@ -104,10 +131,8 @@ Earlier, you SSH'ed into the raspberry pi.  To do this you needed it's IP addres
 Now that the localhost connection has timed out.
 
 * Click the avatar at the top right of the app.
-* Click 'Admin Panel'
-* Change Server
-	* Enter in the full path for the server api, using the IP address you used earlier.  Ex: `http://192.168.1.148:18469/api/v1/`
-* Close the Admin Panel to establish connection
-
-
-
+* Click `Settings`
+* Click `Advanced`
+* Click the `Change` button in the Server Settings row.
+* Set the IP to match that of your Raspberry Pi, and the username and password fields to match the values you entered into your `ob.cfg` file.
+* Click `Save Changes`
