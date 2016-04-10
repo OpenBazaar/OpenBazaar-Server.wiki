@@ -77,8 +77,8 @@ Before changes:
 ```
 After changes:
 ```
-USERNAME=joebloggs
-PASSWORD=aVeryLong&C()mpl1cat3d5tringThatW1llBeVeryHardToGue$5
+USERNAME = joebloggs
+PASSWORD = aVeryLong&C()mpl1cat3d5tringThatW1llBeVeryHardToGue$5
 ```
 
 ## Run the server
