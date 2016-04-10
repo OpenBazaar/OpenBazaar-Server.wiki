@@ -45,25 +45,40 @@ Many of these steps will take a very long time, be patient.  It's a lot to downl
 
 ```
 sudo apt-get update
+sudo apt-get upgrade
 sudo apt-get install -y git python-dev libffi-dev libssl-dev python-setuptools
 sudo easy_install pip
 
 git clone https://github.com/OpenBazaar/OpenBazaar-Server.git
 cd OpenBazaar-Server/
-
+```
+Get on the latest stable release:
+```
+git checkout `git describe --tags`
+```
+Install python requirements for the server to run.
+```
 sudo pip install -r requirements.txt
 ```
 
 ## Set a custom username and password
 
-Open the `ob.cfg` file in your text editor of choice (`nano` comes preinstalled on Raspbian) and set the `USERNAME` and `PASSWORD` variables to values of your choice, e.g.:
+Open the `ob.cfg` file in your text editor of choice (`nano` comes preinstalled on Raspbian):
+```
+nano ob.cfg
+```
 
+Then uncomment and set the `USERNAME` and `PASSWORD` variables to values of your choice, like so.
+Before changes:
+```
+#USERNAME = username
+#PASSWORD = password
+```
+After changes:
 ```
 USERNAME=joebloggs
 PASSWORD=aVeryLong&C()mpl1cat3d5tringThatW1llBeVeryHardToGue$5
 ```
-
-Remember to uncomment the lines in question (i.e. remove the leading # symbols).
 
 ## Run the server
 ```
@@ -75,7 +90,7 @@ python openbazaard.py start -d -a 0.0.0.0
 
 It's preferred that this is done from the client UI:
 
-Account Icon >> Admin Panel >> System >> Turn Server Off
+"Account Icon" >> Settings >> Advanced >> Shut Down the Server
 
 _______________________
 
