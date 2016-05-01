@@ -121,3 +121,23 @@ Now that the localhost connection has timed out.
 * Click the `Change` button in the Server Settings row.
 * Set the IP to match that of your Raspberry Pi, and the username and password fields to match the values you entered into your `ob.cfg` file.
 * Click `Save Changes`
+
+# Step Five - Configuring a static IP
+
+You're probably going to want the Pi to maintain a static IP address on your home network.  This will help with:
+
+* SSHing into the pi in the future
+* Connecting to the Open Bazaar Server from your client running on another computer
+* Port forwarding settings on your router
+
+To set a custom IP, simply open `/etc/dhcpcd.conf` with the command `sudo nano /etc/dhcpcd.conf`.  Then add the following code to the bottom of the file.
+
+( I used `192.168.1.7` because it happened to be the IP address that my PI was already assigned.  I suggest you change it to match your assigned IP address.  So if your pi is currently `192.168.2.13`, then you should change line 3 to `static ip_address=192.168.2.13/24`)
+
+```
+# Static IP
+interface eth0
+static ip_address=192.168.1.7/24
+static routers=192.168.1.1
+static domain_name_servers=192.168.1.1
+```
