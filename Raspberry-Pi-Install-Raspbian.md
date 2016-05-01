@@ -132,8 +132,6 @@ You're probably going to want the Pi to maintain a static IP address on your hom
 
 To set a custom IP, simply open `/etc/dhcpcd.conf` with the command `sudo nano /etc/dhcpcd.conf`.  Then add the following code to the bottom of the file.
 
-( I used `192.168.1.7` because it happened to be the IP address that my PI was already assigned.  I suggest you change it to match your assigned IP address.  So if your pi is currently `192.168.2.13`, then you should change line 3 to `static ip_address=192.168.2.13/24`)
-
 ```
 # Static IP
 interface eth0
@@ -141,3 +139,5 @@ static ip_address=192.168.1.7/24
 static routers=192.168.1.1
 static domain_name_servers=192.168.1.1
 ```
+
+( I used `192.168.1.7` because it happened to be the IP address that my Pi was already assigned.  I suggest you change it to match your assigned IP address.  So if your Pi is currently `192.168.2.13`, then you should change line 3 to `static ip_address=192.168.2.13/24`)
