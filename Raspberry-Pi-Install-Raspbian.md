@@ -130,7 +130,7 @@ You're probably going to want the Pi to maintain a static IP address on your hom
 * Connecting to the Open Bazaar Server from your client running on another computer
 * Port forwarding settings on your router
 
-To set a custom IP, simply open `/etc/dhcpcd.conf` with the command `sudo nano /etc/dhcpcd.conf`.  Then add the following code to the bottom of the file.
+To set a custom IP, simply open `/etc/dhcpcd.conf` with the command `sudo nano /etc/dhcpcd.conf`.  Then add the following code to the bottom of the file:
 
 ```
 # Static IP
