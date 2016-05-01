@@ -1,3 +1,5 @@
+**Important:** It's suggested that you use Raspbian as your server, as it's a better supported OS for the Raspberry Pi.  If you're new to Raspbian, it's a Debian-derived OS built specifically for the Raspberry Pi.  If you're use to Ubuntu, you will find Raspbian very similar. [These instructions are suggested.](https://github.com/OpenBazaar/OpenBazaar-Server/wiki/Raspberry-Pi-Install-Raspbian) 
+
 # Step One - Setup : Ubuntu 14.04
 
 These steps will prepare your Raspberry Pi / Ubuntu server for Open Bazaar.
