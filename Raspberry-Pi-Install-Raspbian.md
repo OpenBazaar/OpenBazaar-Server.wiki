@@ -154,7 +154,7 @@ static domain_name_servers=192.168.2.1
 
 You want your server to be dead simple.  If the power goes out, or the Pi gets unplugged, you want powering it back up to start the server automatically.  There are many ways to do this, but I believe this is the simplest way.
 
-Add the startup command to your rc.local file.  Open the file `sudo /etc/rc.local` and add these lines **before** the `exit 0` line.
+Add the startup command to your rc.local file.  Open the file `sudo nano /etc/rc.local` and add these lines **before** the `exit 0` line.
 
 ```
 # start OB server
