@@ -149,3 +149,17 @@ static ip_address=192.168.2.13/24
 static routers=192.168.2.1
 static domain_name_servers=192.168.2.1
 ```
+
+# Step Six - Start the OB server on reboot
+
+You want your server to be dead simple.  If the power goes out, or the Pi gets unplugged, you want powering it back up to start the server automatically.  There are many ways to do this, but I believe this is the simplest way.
+
+Add the startup command to your rc.local file.  Open the file `sudo /etc/rc.local` and add these lines *before* the `exit 0` line.
+
+```
+# start OB server
+su pi -c 'cd /home/pi/OpenBazaar-Server/ && python openbazaard.py start -d -a 0.0.0.0'
+```
+
+This assumes that the `pi` user is the one that you've been using so far, and the Open Bazaar Server repo was cloned to your home directory.  If you followed this guide for your setup, this should all be true.
+
