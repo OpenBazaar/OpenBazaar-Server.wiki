@@ -140,4 +140,12 @@ static routers=192.168.1.1
 static domain_name_servers=192.168.1.1
 ```
 
-( I used `192.168.1.7` because it happened to be the IP address that my Pi was already assigned.  I suggest you change it to match your assigned IP address.  So if your Pi is currently `192.168.2.13`, then you should change line 3 to `static ip_address=192.168.2.13/24`)
+I used `192.168.1.7` because it happened to be the IP address that my Pi was already assigned.  I suggest you change it to match your assigned IP address.  So if your Pi is currently `192.168.2.13`, then your code should be:
+
+```
+# Static IP
+interface eth0
+static ip_address=192.168.2.13/24
+static routers=192.168.2.1
+static domain_name_servers=192.168.2.1
+```
