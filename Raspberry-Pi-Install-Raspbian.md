@@ -122,6 +122,8 @@ Now that the localhost connection has timed out.
 * Set the IP to match that of your Raspberry Pi, and the username and password fields to match the values you entered into your `ob.cfg` file.
 * Click `Save Changes`
 
+_______________________
+
 # Step Five - Configuring a static IP
 
 You're probably going to want the Pi to maintain a static IP address on your home network.  This will help with:
@@ -150,6 +152,8 @@ static routers=192.168.2.1
 static domain_name_servers=192.168.2.1
 ```
 
+_______________________
+
 # Step Six - Start the OB server on reboot
 
 You want your server to be dead simple.  If the power goes out, or the Pi gets unplugged, you want powering it back up to start the server automatically.  There are many ways to do this, but I believe this is the simplest way.
@@ -162,4 +166,3 @@ su pi -c 'cd /home/pi/OpenBazaar-Server/ && python openbazaard.py start -d -a 0.
 ```
 
 This assumes that the `pi` user is the one that you've been using so far, and the Open Bazaar Server repo was cloned to your home directory.  If you followed this guide for your setup, this should all be true.
-
