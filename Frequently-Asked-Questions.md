@@ -43,9 +43,9 @@ Not yet.
 
 ### Will I need to run a node to browse or buy things from _OpenBazaar_?
 
-There are some emerging third party services that will act as a search engine for browsing listings on _OpenBazaar_, such as [BazaarBay](https://bazaarbay.org).
+There are third party services that will act as a search engine for browsing listings on _OpenBazaar_, such as [Duo Search](https://duosear.ch) and [BazaarBay](https://bazaarbay.org).
 
-You will need to run a node to buy items from users on _OpenBazaar_ at this stage. You can use services such as [Provistor](https://provistor.com) that faciliate running a node.
+You will need to run a node to buy items from users on _OpenBazaar_ at this stage. You can use services such as [HostedBazaar](http://hostedbazaar.com/) that facilitate running a node.
 
 ---
 
