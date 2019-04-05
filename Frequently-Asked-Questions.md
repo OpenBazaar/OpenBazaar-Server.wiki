@@ -15,10 +15,6 @@ Because there's no company or organization running OpenBazaar, there's no one to
 
 Download the program when it becomes available. Install it and it will show you how to set up a store in just a couple minutes.
 
-### Why is Bitcoin the only supported payment method?
-
-Bitcoin is used because of its unique benefits over other payment methods. Bitcoin has low fees to use, and there's no permission required to send or receive Bitcoin either. Bitcoin also allows for an escrow system that is very secure. Bitcoin gives people more control over their own money, and this fits in perfectly with OpenBazaar, a tool designed to give people back control over their own online trade.
-
 ### Does _OpenBazaar_ cost anything?
 
 No... and it never will.
